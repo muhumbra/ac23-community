@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a reproducible AC23 problem
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: Search existing issues first. Never include account credentials, raw network captures, original game files or personal information.
+  - type: input
+    id: version
+    attributes:
+      label: AC23 version
+      description: Check the release tag or executable Properties > Details.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System details
+      description: Windows version, GPU, driver version and relevant settings
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the server and in-game location if relevant, without personal details.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+      description: Include error messages and how frequently the issue occurs.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or sanitized logs
+      description: Remove names, credentials and other private information before uploading.
