@@ -1,8 +1,11 @@
-# AC23
+# AC2³ (AC2 Cubed)
 
-AC23 is an independent, unofficial Windows client project for Asheron's Call 2. Its focus is a modern Direct3D 11 renderer, smooth performance and a better experience on current Windows PCs.
+AC2³ (AC23) is a solo hobby project: an unofficial modern Windows client for Asheron's Call 2, made for fun. Its focus is a modern Direct3D 11 renderer, smooth performance and a better experience on current Windows PCs.
 
-**Release status:** In development; public downloads are not available yet.
+**The public alpha is available!** Expect bugs and unfinished features.
+
+- [Download AC2³](https://wrighty.dev/download/)
+- [Project website and screenshots](https://wrighty.dev/)
 
 ## Highlights
 
@@ -16,6 +19,7 @@ AC23 is an independent, unofficial Windows client project for Asheron's Call 2. 
 You will need Windows 10 or 11 (64-bit), a Direct3D 11-capable GPU and your own lawfully obtained original game data files. AC23 does not supply the original game data or a server account.
 
 - [Installation and troubleshooting](INSTALL.md)
+- [Player guide, screenshots and diagnostic captures](https://wrighty.dev/guide/)
 - [FAQ and current limitations](FAQ.md)
 - [Release history and downloads](https://github.com/muhumbra/ac23-community/releases)
 - [Report an issue](https://github.com/muhumbra/ac23-community/issues/new/choose)
