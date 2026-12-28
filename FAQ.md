@@ -14,4 +14,6 @@
 
 **How can I help?** Report reproducible problems or suggestions in [Issues](https://github.com/muhumbra/ac23-community/issues). Include the client version, system details and relevant screenshots or sanitized logs.
 
-**Where can I download it?** [Releases](https://github.com/muhumbra/ac23-community/releases), once the first public version is published.
+**Where can I download it?** The public alpha is available from the [download page](https://wrighty.dev/download/) and [GitHub Releases](https://github.com/muhumbra/ac23-community/releases).
+
+**Why does Windows warn me about the executable?** Early builds are unsigned. See the [Windows security warning and checksum guidance](https://wrighty.dev/install/#windows-security-warning). Don't disable security protections.

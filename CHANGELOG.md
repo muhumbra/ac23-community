@@ -1,5 +1,7 @@
 # Changelog
 
-## Unreleased
+## [v0.1.0-alpha.1](https://github.com/muhumbra/ac23-community/releases/tag/v0.1.0-alpha.1)
 
-AC23 is currently in development. Public release notes and version history will appear on the [Releases page](https://github.com/muhumbra/ac23-community/releases) as builds are published.
+First public alpha, published 28 December 2026. A standalone Windows executable with modern rendering and online client functionality in active development. Expect bugs and incomplete features; original game files and a compatible server are required.
+
+See the [release notes and downloads](https://github.com/muhumbra/ac23-community/releases/tag/v0.1.0-alpha.1) for the published assets and [the website](https://wrighty.dev/) for installation and player guidance.
